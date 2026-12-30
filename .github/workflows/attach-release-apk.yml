@@ -1,0 +1,41 @@
+name: Attach Release APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to attach APK to (e.g. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
+      filename:
+        description: 'APK filename on apk-releases branch'
+        required: true
+        default: 'Strivo-v1.0.0.apk'
+
+permissions:
+  contents: write
+
+jobs:
+  attach-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout apk-releases branch
+        uses: actions/checkout@v4
+        with:
+          ref: apk-releases
+          sparse-checkout: |
+            ${{ inputs.filename }}
+          sparse-checkout-cone-mode: false
+
+      - name: Upload APK and SHA256SUMS to GitHub Release Assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          APK: ${{ inputs.filename }}
+        run: |
+          if [ ! -f "$APK" ]; then
+            echo "File $APK not found on apk-releases branch"
+            exit 1
+          fi
+          sha256sum "$APK" > SHA256SUMS.txt
+          gh release upload "$TAG" "$APK" SHA256SUMS.txt --clobber

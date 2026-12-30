@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Strivo</string>
+    <string name="widget_2x2_label">Strivo</string>
+    <string name="widget_4x2_label">Strivo Stats</string>
+    <string name="widget_ring_label">Strivo Ring</string>
+    <string name="widget_pill_label">Strivo Pill</string>
+    <string name="widget_streak_label">Strivo Streak</string>
+    <string name="widget_desc">Today\'s steps, goal progress and quick open</string>
+    <string name="widget_wide_desc">Wide dashboard with steps, distance, calories, duration and goal bar</string>
+    <string name="widget_ring_desc">Glowing circular progress ring with steps and goal percentage</string>
+    <string name="widget_pill_desc">Compact horizontal pill with steps, progress bar, distance and calories</string>
+    <string name="widget_streak_desc">Current streak flame with 7-day rounded activity bar chart</string>
+    <string name="hc_rationale_title">Strivo &amp; Health Connect</string>
+</resources>

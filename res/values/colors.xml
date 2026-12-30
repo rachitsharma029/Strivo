@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_bg">#000000</color>
+    <color name="status_bar_bg">#000000</color>
+    <color name="ic_launcher_bg">#F50004</color>
+    <color name="icon_bg_rose">#E11D48</color>
+    <color name="icon_bg_orange">#FF6B00</color>
+    <color name="icon_bg_gold">#F5B700</color>
+    <color name="icon_bg_lime">#A3E635</color>
+    <color name="icon_bg_green">#22C55E</color>
+    <color name="icon_bg_teal">#14B8A6</color>
+    <color name="icon_bg_blue">#007BFF</color>
+    <color name="icon_bg_indigo">#6366F1</color>
+    <color name="icon_bg_purple">#A855F7</color>
+    <color name="icon_bg_pink">#EC4899</color>
+    <color name="icon_bg_black">#1C1C21</color>
+</resources>
