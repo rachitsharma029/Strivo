@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0.0-E30512?style=flat-square" alt="Version v1.0.0" />
+  <img src="https://img.shields.io/badge/Version-v1.0.1-E30512?style=flat-square" alt="Version v1.0.1" />
   <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-22C55E?style=flat-square" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Refresh%20Rate-120Hz%20Ready-007BFF?style=flat-square" alt="120Hz Ready" />
   <img src="https://img.shields.io/badge/Languages-16%20%2B%20System-8B5CF6?style=flat-square" alt="16 Languages" />
@@ -23,11 +23,11 @@
 
 ## Download
 
-Grab **`Strivo-v1.0.0.apk`** (and `SHA256SUMS.txt`) directly from the **Assets** section on the [GitHub Releases](../../releases/latest) page *(always points to the newest release)*.
+Grab **`Strivo-v1.0.1.apk`** (and `SHA256SUMS.txt`) directly from the **Assets** section on the [GitHub Releases](../../releases/latest) page *(always points to the newest release)*.
 
-- **Signed APK:** `Strivo-v1.0.0.apk` (`v1.0.0` · `com.strivo.stepcounter` · Android 7.0 to Android 16+)
-- **Moving from old app:** Because Strivo uses its own fresh package ID (`com.strivo.stepcounter`, `versionCode: 1`), export a JSON backup from **Settings → Backup & Restore** in the old app first and import it into Strivo to keep your step history.
-- **Offline by design:** All data stays locally on your device in `strivo.db`.
+- **Signed APK:** `Strivo-v1.0.1.apk` (`v1.0.1` · Android 7.0 to Android 16+)
+- **In-place updates:** Install directly over `Strivo v1.0.0` (original build) or earlier `Stride` builds without losing your local step history (`versionCode: 23`).
+- **Offline by design:** All data stays locally on your device in an offline SQLite database.
 
 ---
 

@@ -1,4 +1,4 @@
-package com.strivo.stepcounter;
+package com.stride.stepcounter;
 
 import android.Manifest;
 import android.app.Activity;
@@ -67,7 +67,7 @@ import java.util.List;
 import java.util.Locale;
 
 public class MainActivity extends Activity implements SensorEventListener {
-    private static final String PREFS_NAME = "strivo_prefs";
+    private static final String PREFS_NAME = "stride_prefs";
     private static final String KEY_LAST_HW_COUNTER = "last_hw_counter";
     private static final String KEY_TRACKING_ENABLED = "tracking_enabled";
     private static final String KEY_BG_ENABLED = "bg_service_enabled";
@@ -104,7 +104,7 @@ public class MainActivity extends Activity implements SensorEventListener {
     private static final String DEV_INSTAGRAM_URL = "https://www.instagram.com/rachitsharma029";
     private static final String SUPPORT_CHAI_URL = "https://buymeachai.ezee.li/rachitsharma029";
     private static final String DEV_HANDLE = "@RachitSharma029";
-    private static final String APP_VERSION_LABEL = "v1.0.0";
+    private static final String APP_VERSION_LABEL = "v1.0.1";
 
     private int activeTab = TAB_TODAY;
     private int goalReturnTab = TAB_TODAY;
@@ -5384,7 +5384,7 @@ public class MainActivity extends Activity implements SensorEventListener {
                 "Privacy & Health Connect",
                 "• No account, no ads, zero INTERNET permission.\n"
                         + "• Zero GPS or location access required.\n"
-                        + "• All steps stay in local SQLite (strivo.db).\n"
+                        + "• All steps stay in local SQLite (stride.db).\n"
                         + "• Health Connect only reads/writes steps & calories when you enable it.",
                 "GOT IT");
     }
@@ -5417,7 +5417,13 @@ public class MainActivity extends Activity implements SensorEventListener {
 
         String[][] releases = {
                 {
-                        "v1.0.0", "Latest",
+                        "v1.0.1", "Latest",
+                        "• Fixed seamless in-place update directly over existing app (keeps all step history, profile & settings).\n"
+                                + "• Preserves Strivo name across launcher, widgets, notifications, backups & all 16 languages.\n"
+                                + "• Includes full Edit Profile draft mode, selection highlights, Remove DP/Banner & clear buttons."
+                },
+                {
+                        "v1.0.0", "Release",
                         "• Welcome to Strivo — clean, offline step counter for Android.\n"
                                 + "• Improved Edit Profile: draft mode, instant selection highlights & Remove DP/Banner.\n"
                                 + "• 3 home screen styles, 3 themes & 12 borderless app icons with hex matching.\n"

@@ -1,4 +1,4 @@
-package com.strivo.stepcounter;
+package com.stride.stepcounter;
 
 import android.app.PendingIntent;
 import android.appwidget.AppWidgetManager;
@@ -12,7 +12,7 @@ import android.os.Bundle;
 import android.widget.RemoteViews;
 
 public class StrideWidgetProvider extends AppWidgetProvider {
-    static final String PREFS_NAME = "strivo_prefs";
+    static final String PREFS_NAME = "stride_prefs";
     static final String KEY_WIDGET_STEPS = "widget_today_steps";
     static final String KEY_WIDGET_GOAL = "widget_today_goal";
     static final String KEY_WIDGET_DIST = "widget_today_dist";

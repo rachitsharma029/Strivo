@@ -1,4 +1,4 @@
-package com.strivo.stepcounter;
+package com.stride.stepcounter;
 
 import android.content.Context;
 import android.graphics.Typeface;

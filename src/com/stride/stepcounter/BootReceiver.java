@@ -1,4 +1,4 @@
-package com.strivo.stepcounter;
+package com.stride.stepcounter;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -11,7 +11,7 @@ public class BootReceiver extends BroadcastReceiver {
         if (intent == null || !Intent.ACTION_BOOT_COMPLETED.equals(intent.getAction())) {
             return;
         }
-        SharedPreferences prefs = context.getSharedPreferences("strivo_prefs", Context.MODE_PRIVATE);
+        SharedPreferences prefs = context.getSharedPreferences("stride_prefs", Context.MODE_PRIVATE);
         // Reset hardware counter baseline since device just rebooted
         prefs.edit()
                 .putLong("last_hw_counter", -1L)

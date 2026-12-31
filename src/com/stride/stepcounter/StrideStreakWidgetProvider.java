@@ -1,4 +1,4 @@
-package com.strivo.stepcounter;
+package com.stride.stepcounter;
 
 import android.app.PendingIntent;
 import android.appwidget.AppWidgetManager;
