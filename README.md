@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0.1-E30512?style=flat-square" alt="Version v1.0.1" />
+  <img src="https://img.shields.io/badge/Version-v1.0.2-E30512?style=flat-square" alt="Version v1.0.2" />
   <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-22C55E?style=flat-square" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Refresh%20Rate-120Hz%20Ready-007BFF?style=flat-square" alt="120Hz Ready" />
   <img src="https://img.shields.io/badge/Languages-16%20%2B%20System-8B5CF6?style=flat-square" alt="16 Languages" />
@@ -23,11 +23,11 @@
 
 ## Download
 
-Grab **`Strivo-v1.0.1.apk`** (and `SHA256SUMS.txt`) directly from the **Assets** section on the [GitHub Releases](../../releases/latest) page *(always points to the newest release)*.
+Grab **`Strivo-v1.0.2.apk`** (and `SHA256SUMS.txt`) directly from the **Assets** section on the [GitHub Releases](../../releases/latest) page *(always points to the newest release)*.
 
-- **Signed APK:** `Strivo-v1.0.1.apk` (`v1.0.1` · Android 7.0 to Android 16+)
-- **In-place updates:** Install directly over `Strivo v1.0.0` (original build) or earlier `Stride` builds without losing your local step history (`versionCode: 23`).
-- **Offline by design:** All data stays locally on your device in an offline SQLite database.
+- **Signed APK:** `Strivo-v1.0.2.apk` (`v1.0.2` · `com.strivo.stepcounter` · `versionCode: 2` · Android 7.0 to Android 16+)
+- **Moving from old `com.stride.stepcounter` build:** Because Strivo now uses its own package ID (`com.strivo.stepcounter`), it installs as a separate app. Export a JSON backup from **Settings → Backup & Restore → Export JSON** in the old app first, then import it into Strivo and uninstall the old app.
+- **Offline by design:** All data stays locally on your device in `strivo.db`.
 
 ---
 

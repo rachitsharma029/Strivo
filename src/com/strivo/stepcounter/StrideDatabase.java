@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -17,9 +17,9 @@ import java.util.Iterator;
 import java.util.Locale;
 
 public class StrideDatabase extends SQLiteOpenHelper {
-    private static final String DB_NAME = "stride.db";
+    private static final String DB_NAME = "strivo.db";
     private static final int DB_VERSION = 1;
-    private static final String PREFS_NAME = "stride_prefs";
+    private static final String PREFS_NAME = "strivo_prefs";
     private static final String KEY_APP_STATE = "app_state_json";
     private static final String KV_APP_STATE = "app_state_json";
 

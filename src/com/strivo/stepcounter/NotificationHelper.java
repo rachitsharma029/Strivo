@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.Manifest;
 import android.app.Notification;
@@ -14,8 +14,8 @@ import java.text.NumberFormat;
 import java.util.Locale;
 
 public class NotificationHelper {
-    public static final String CHANNEL_LIVE = "stride_live_alerts_v2";
-    public static final String CHANNEL_GOAL = "stride_goal_alerts";
+    public static final String CHANNEL_LIVE = "strivo_live_alerts_v2";
+    public static final String CHANNEL_GOAL = "strivo_goal_alerts";
     public static final int ID_LIVE = 2001;
     public static final int ID_GOAL = 2002;
 
@@ -23,12 +23,6 @@ public class NotificationHelper {
         if (Build.VERSION.SDK_INT < 26) return;
         NotificationManager nm = (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
         if (nm == null) return;
-
-        // Clean up old v1 channel so Phone Notification Settings stays neat
-        try {
-            nm.deleteNotificationChannel("stride_live_steps");
-        } catch (Exception ignored) {
-        }
 
         // IMPORTANCE_DEFAULT with NO sound & NO vibration allows Android 15/16 / ColorOS / OxygenOS /
         // Realme UI / One UI / OriginOS / HyperOS / MagicOS to promote cleanly into Live Alerts / Live Updates!

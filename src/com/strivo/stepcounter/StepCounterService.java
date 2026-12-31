@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.Manifest;
 import android.app.Notification;
@@ -16,12 +16,12 @@ import android.os.Build;
 import android.os.IBinder;
 
 public class StepCounterService extends Service implements SensorEventListener {
-    public static final String ACTION_STEPS_UPDATED = "com.stride.stepcounter.STEPS_UPDATED";
+    public static final String ACTION_STEPS_UPDATED = "com.strivo.stepcounter.STEPS_UPDATED";
     public static final String EXTRA_DELTA = "delta";
     public static final String EXTRA_IS_RUN = "is_run";
     public static final String EXTRA_TOTAL = "total";
 
-    private static final String PREFS_NAME = "stride_prefs";
+    private static final String PREFS_NAME = "strivo_prefs";
     private static final String KEY_LAST_HW_COUNTER = "last_hw_counter";
     private static final String KEY_LAST_HW_COUNTER_DATE = "last_hw_counter_date";
     private static final String KEY_LAST_HW_COUNTER_TS = "last_hw_counter_ts";
