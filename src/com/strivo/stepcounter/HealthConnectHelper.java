@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.app.Activity;
 import android.content.Context;
@@ -124,7 +124,7 @@ public class HealthConnectHelper {
                 android.health.connect.datatypes.Metadata stepMeta =
                         new android.health.connect.datatypes.Metadata.Builder()
                                 .setDataOrigin(origin)
-                                .setClientRecordId("stride_daily_" + dateKey)
+                                .setClientRecordId("strivo_daily_" + dateKey)
                                 .setClientRecordVersion(System.currentTimeMillis())
                                 .setRecordingMethod(android.health.connect.datatypes.Metadata.RECORDING_METHOD_AUTOMATICALLY_RECORDED)
                                 .build();
@@ -139,7 +139,7 @@ public class HealthConnectHelper {
                     android.health.connect.datatypes.Metadata calMeta =
                             new android.health.connect.datatypes.Metadata.Builder()
                                     .setDataOrigin(origin)
-                                    .setClientRecordId("stride_cal_" + dateKey)
+                                    .setClientRecordId("strivo_cal_" + dateKey)
                                     .setClientRecordVersion(System.currentTimeMillis())
                                     .setRecordingMethod(android.health.connect.datatypes.Metadata.RECORDING_METHOD_AUTOMATICALLY_RECORDED)
                                     .build();

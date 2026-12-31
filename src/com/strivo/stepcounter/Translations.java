@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import java.util.HashMap;
 import java.util.Map;

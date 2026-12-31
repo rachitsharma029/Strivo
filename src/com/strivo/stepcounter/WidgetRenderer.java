@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.content.Context;
 import android.content.res.Configuration;

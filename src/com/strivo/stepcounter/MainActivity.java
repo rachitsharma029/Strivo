@@ -1,4 +1,4 @@
-package com.stride.stepcounter;
+package com.strivo.stepcounter;
 
 import android.Manifest;
 import android.app.Activity;
@@ -67,7 +67,7 @@ import java.util.List;
 import java.util.Locale;
 
 public class MainActivity extends Activity implements SensorEventListener {
-    private static final String PREFS_NAME = "stride_prefs";
+    private static final String PREFS_NAME = "strivo_prefs";
     private static final String KEY_LAST_HW_COUNTER = "last_hw_counter";
     private static final String KEY_TRACKING_ENABLED = "tracking_enabled";
     private static final String KEY_BG_ENABLED = "bg_service_enabled";
@@ -5384,7 +5384,7 @@ public class MainActivity extends Activity implements SensorEventListener {
                 "Privacy & Health Connect",
                 "• No account, no ads, zero INTERNET permission.\n"
                         + "• Zero GPS or location access required.\n"
-                        + "• All steps stay in local SQLite (stride.db).\n"
+                        + "• All steps stay in local SQLite (strivo.db).\n"
                         + "• Health Connect only reads/writes steps & calories when you enable it.",
                 "GOT IT");
     }

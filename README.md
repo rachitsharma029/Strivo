@@ -25,9 +25,9 @@
 
 Grab **`Strivo-v1.0.0.apk`** (and `SHA256SUMS.txt`) directly from the **Assets** section on the [GitHub Releases](../../releases/latest) page *(always points to the newest release)*.
 
-- **Signed APK:** `Strivo-v1.0.0.apk` (`v1.0.0` · Android 7.0 to Android 16+)
-- **In-place updates:** Signed with the same release key (`versionCode: 22`) so updating from previous builds keeps your local step history safe.
-- **Offline by design:** All data stays locally on your device in an offline SQLite database.
+- **Signed APK:** `Strivo-v1.0.0.apk` (`v1.0.0` · `com.strivo.stepcounter` · Android 7.0 to Android 16+)
+- **Moving from old app:** Because Strivo uses its own fresh package ID (`com.strivo.stepcounter`, `versionCode: 1`), export a JSON backup from **Settings → Backup & Restore** in the old app first and import it into Strivo to keep your step history.
+- **Offline by design:** All data stays locally on your device in `strivo.db`.
 
 ---
 
